@@ -13,8 +13,8 @@ st.set_page_config(
     layout="wide"
 )
 
-BASE = "/content/drive/MyDrive/Biomedical_Audio_Project"
-RESULTS = os.path.join(BASE, "Results")
+BASE = os.path.dirname(os.path.abspath(__file__))
+RESULTS = BASE
 
 @st.cache_resource
 def load_models():
